@@ -1,5 +1,7 @@
 # GregTech Idle Generator Fix
 
+<img src="docs/logo.png" alt="Gas turbine face" width="128">
+
 GregTech for Minecraft 1.7.10 (GT5-Unofficial) shows a single-block generator as active (animated) whenever its internal buffer
 holds some power, even when nothing is drawing from it. A full generator with no cables attached looks like it is
 running forever. 
@@ -37,6 +39,10 @@ dedicated server, only operators see the chat message).
 
 A mixin runs after GregTech's own tick on each generator and sets it active only when it is allowed to work and its
 average output is above zero.
+
+## Credits
+
+The logo is the gas turbine texture from [GT5-Unofficial](https://github.com/GTNewHorizons/GT5-Unofficial), which is also LGPL-3.0.
 
 ## License
 
