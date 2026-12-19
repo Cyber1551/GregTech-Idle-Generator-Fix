@@ -1,8 +1,10 @@
 # GregTech Idle Generator Fix
 
-GregTech for Minecraft 1.7.10 (GT5-Unofficial) shows a single-block generator as active whenever its internal buffer
+GregTech for Minecraft 1.7.10 (GT5-Unofficial) shows a single-block generator as active (animated) whenever its internal buffer
 holds some power, even when nothing is drawing from it. A full generator with no cables attached looks like it is
-running forever. With this mod a generator only looks active while it is switched on and actually putting out power.
+running forever. 
+
+**FIX:** With this mod a generator only looks active while it is actually generating and outputting power.
 
 ## Affected machines
 
