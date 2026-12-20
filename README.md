@@ -1,6 +1,9 @@
+<img src="docs/logo.png" alt="Gas turbine face" width="128">
+
 # GregTech Idle Generator Fix
 
-<img src="docs/logo.png" alt="Gas turbine face" width="128">
+[![MCVersion](https://img.shields.io/badge/Available%20for-MC%201.7%20-informational)](https://www.curseforge.com/minecraft/mc-mods/gregtech-idle-generator-fix) [![License](https://img.shields.io/badge/License-LGPLv3-orange.svg?style=flat-square)](LICENSE)
+---
 
 GregTech for Minecraft 1.7.10 (GT5-Unofficial) shows a single-block generator as active (animated) whenever its internal buffer
 holds some power, even when nothing is drawing from it. A full generator with no cables attached looks like it is
