@@ -8,6 +8,10 @@ running forever.
 
 **FIX:** With this mod a generator only looks active while it is actually generating and outputting power.
 
+| Before | After |
+| --- | --- |
+| <img src="docs/before.gif" alt="Idle gas turbine still animating without the fix" width="400"> | <img src="docs/after.gif" alt="Idle gas turbine standing still with the fix" width="400"> |
+
 ## Affected machines
 
 - Steam Turbine
