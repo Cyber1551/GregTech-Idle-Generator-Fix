@@ -13,7 +13,7 @@ running forever.
 
 | Before | After |
 | --- | --- |
-| <img src="docs/before.gif" alt="Idle gas turbine still animating without the fix" width="400"> | <img src="docs/after.gif" alt="Idle gas turbine standing still with the fix" width="400"> |
+| <img src="docs/before.gif" alt="Idle gas turbine still animating without the fix" width="395"> | <img src="docs/after.gif" alt="Idle gas turbine standing still with the fix" width="395"> |
 
 ## Affected machines
 
