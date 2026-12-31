@@ -42,10 +42,29 @@ and a client that has it can still join a server that does not.
 If the installed GregTech version is not supported, the mod says so in the log and in chat when you join (on a
 dedicated server, only operators see the chat message).
 
+## Config
+
+The file is `config/gtidlegeneratorfix.cfg`. It is read on the server, so a client's copy has no effect there.
+
+- `activeHoldTicks` (default 32, from 0 to 1200): how long a generator keeps looking active after it last sent out
+  power, in ticks (20 ticks = 1 second).
+
+  Generators of every tier send power in bursts, not as a steady stream. When a machine uses less than the generator
+  can supply, there are short gaps between bursts, and without a hold the generator would blink on and off during
+  them.
+
+  The default of 32 (1.6 seconds) keeps it steady for anything using at least 1/32 of the generator's output, for
+  example 1 EU/t from an LV generator or 4 EU/t from an MV one. The price is that it stays lit for 1.6 seconds after
+  it really stops.
+
+  Set it to 0 to turn generators off instantly. That is fine with a handful of generators, but every blink makes the
+  game redraw the blocks around it, so a large bank of blinking generators can lower your FPS.
+
 ## How it works
 
 A mixin runs after GregTech's own tick on each generator and sets it active only when it is allowed to work and its
-average output is above zero.
+average output is above zero. It waits 25 ticks after a generator loads before doing this, because GregTech does not
+output any power in the first second.
 
 ## Credits
 

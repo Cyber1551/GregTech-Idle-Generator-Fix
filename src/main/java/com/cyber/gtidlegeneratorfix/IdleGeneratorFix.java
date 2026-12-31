@@ -5,6 +5,7 @@ import org.apache.logging.log4j.Logger;
 
 import cpw.mods.fml.common.Mod;
 import cpw.mods.fml.common.event.FMLInitializationEvent;
+import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 
 @Mod(
     modid = IdleGeneratorFix.MODID,
@@ -18,6 +19,12 @@ public class IdleGeneratorFix {
     public static final String MODID = "gtidlegeneratorfix";
 
     public static final Logger LOG = LogManager.getLogger(MODID);
+
+    /** Loads the config before any world, and so any generator, can start ticking. */
+    @Mod.EventHandler
+    public void preInit(FMLPreInitializationEvent event) {
+        Config.load(event.getSuggestedConfigurationFile());
+    }
 
     /** Reports in the log and in chat when the mixin could not patch the installed GregTech, as it fails silently. */
     @Mod.EventHandler
